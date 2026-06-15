@@ -1,0 +1,232 @@
+<html>
+
+
+<head>
+
+<title>Inventario</title>
+
+</head>
+
+
+<body>
+
+
+<h1>Gestión Inventario</h1>
+
+
+<h2>Registro de producto</h2>
+
+
+Código:
+
+<input id="codigo">
+
+
+<br><br>
+
+
+Nombre:
+
+<input id="nombre">
+
+
+<br><br>
+
+
+Categoría:
+
+<input id="categoria">
+
+
+<br><br>
+
+
+Precio:
+
+<input id="precio">
+
+
+<br><br>
+
+
+Stock:
+
+<input id="stock">
+
+
+<br><br>
+
+
+<button id="guardar">
+Guardar producto
+</button>
+
+
+<p id="resultado"></p>
+
+
+
+<hr>
+
+
+
+<h2>Consulta de inventario</h2>
+
+
+Código producto:
+
+<input id="buscar">
+
+
+<button id="consultar">
+Buscar
+</button>
+
+
+<p id="consulta"></p>
+
+
+
+<hr>
+
+
+
+<h2>Actualización de stock</h2>
+
+
+Código:
+
+<input id="codigoStock">
+
+
+<br><br>
+
+
+Nuevo stock:
+
+<input id="nuevoStock">
+
+
+<br><br>
+
+
+<button id="actualizar">
+Actualizar stock
+</button>
+
+
+<p id="stockResultado"></p>
+
+
+
+
+<script>
+
+
+// Registro producto
+
+guardar.onclick=function(){
+
+
+let precio =
+document.getElementById("precio").value;
+
+
+
+if(precio.includes("."))
+{
+
+resultado.innerHTML =
+"Error: Precio debe ser entero";
+
+}
+
+else
+{
+
+resultado.innerHTML =
+"Producto registrado correctamente";
+
+}
+
+
+}
+
+
+
+
+// Consulta inventario
+
+consultar.onclick=function(){
+
+
+let codigo =
+document.getElementById("buscar").value;
+
+
+
+if(codigo=="P001")
+{
+
+
+consulta.innerHTML =
+"Producto: Mouse | Stock: 10";
+
+
+}
+
+else
+{
+
+consulta.innerHTML =
+"Producto no encontrado";
+
+}
+
+
+}
+
+
+
+
+
+// Actualizar stock
+
+
+actualizar.onclick=function(){
+
+
+let stock =
+document.getElementById("nuevoStock").value;
+
+
+
+if(stock > 0)
+{
+
+stockResultado.innerHTML =
+"Stock actualizado correctamente";
+
+}
+
+else
+{
+
+stockResultado.innerHTML =
+"Stock inválido";
+
+}
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+
+</html>

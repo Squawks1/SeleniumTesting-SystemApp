@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>System Inventario</title>
+
+</head>
+
+
+<body>
+
+
+<h1>Sistema Inventario</h1>
+
+
+<h3>Inicio de sesión</h3>
+
+
+<label>Usuario</label>
+
+<input id="usuario">
+
+
+<br><br>
+
+
+<label>Contraseña</label>
+
+<input id="password" type="password">
+
+
+<br><br>
+
+
+<button id="btnIngresar">
+Ingresar
+</button>
+
+
+<p id="mensaje"></p>
+
+
+
+<script>
+
+
+document
+.getElementById("btnIngresar")
+.onclick=function(){
+
+
+let usuario =
+document.getElementById("usuario").value;
+
+
+let password =
+document.getElementById("password").value;
+
+
+
+if(usuario=="admin" &&
+password=="1234")
+{
+
+window.location="inventario.html";
+
+}
+
+else
+{
+
+document
+.getElementById("mensaje")
+.innerHTML =
+"Usuario incorrecto";
+
+}
+
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
